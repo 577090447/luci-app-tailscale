@@ -1,5 +1,5 @@
 config main 'main'
-	option enabled '0'
+	option enabled '1'
 	option bin_dir '/usr/sbin'
 	option state_dir '/etc/tailscale'
 	option socket '/var/run/tailscale/tailscaled.sock'
